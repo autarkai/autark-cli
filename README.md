@@ -3,7 +3,7 @@
 Set up Autark in the AI tools you already have.
 
 ```bash
-npx autark init
+npx @autark/cli init
 ```
 
 Detects what you have installed, writes the config where it can, and prints exact
@@ -25,9 +25,9 @@ needs a translation proxy. The installer says so rather than pretending.
 ## Commands
 
 ```bash
-npx autark init              # detect and configure
-npx autark init --key <key>  # use an existing key
-npx autark status            # show what was detected
+npx @autark/cli init              # detect and configure
+npx @autark/cli init --key <key>  # use an existing key
+npx @autark/cli status            # show what was detected
 ```
 
 ## What it will not do

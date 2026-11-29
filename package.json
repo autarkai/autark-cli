@@ -1,5 +1,5 @@
 {
-  "name": "autark",
+  "name": "@autark/cli",
   "version": "0.1.0",
   "description": "Set up Autark in your AI coding tools with one command.",
   "bin": {
