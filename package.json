@@ -1,0 +1,29 @@
+{
+  "name": "autark",
+  "version": "0.1.0",
+  "description": "Set up Autark in your AI coding tools with one command.",
+  "bin": {
+    "autark": "./bin/autark.js"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "autark",
+    "llm",
+    "ai",
+    "cli",
+    "mcp"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apasilacyans/autark-cli.git"
+  }
+}
