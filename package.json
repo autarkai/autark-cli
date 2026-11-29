@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Set up Autark in your AI coding tools with one command.",
   "bin": {
-    "autark": "./bin/autark.js"
+    "autark": "bin/autark.js"
   },
   "type": "module",
   "files": [
