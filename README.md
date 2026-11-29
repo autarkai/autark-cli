@@ -1,5 +1,8 @@
 # autark
 
+[![npm](https://img.shields.io/npm/v/@autarkai/cli.svg)](https://www.npmjs.com/package/@autarkai/cli)
+[![license](https://img.shields.io/npm/l/@autarkai/cli.svg)](./LICENSE)
+
 Set up Autark in the AI tools you already have.
 
 ```bash
