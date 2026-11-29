@@ -1,5 +1,5 @@
 {
-  "name": "@autark/cli",
+  "name": "@autarkai/cli",
   "version": "0.1.0",
   "description": "Set up Autark in your AI coding tools with one command.",
   "bin": {
@@ -30,5 +30,10 @@
   "bugs": {
     "url": "https://github.com/autarkai/autark-cli/issues"
   },
-  "homepage": "https://autark.ai/integrations"
+  "homepage": "https://autark.ai/integrations",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "private": false
 }
